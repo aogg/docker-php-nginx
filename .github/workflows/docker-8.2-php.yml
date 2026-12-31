@@ -12,6 +12,7 @@ on:
       - "!other/**"
       - "!docker-build/**"
       - "!.github/workflows/*.yml"
+      - "!./nginx-conf.d/lua.host.dir.conf"
       - ".github/workflows/docker-8.2-php.yml"
 
 jobs:

@@ -15,6 +15,7 @@ on:
       - "./provision_bootstrap.d/**"
       - "./provision_entrypoint.d/**"
       - "./provision-build.d/**"
+      - "!./nginx-conf.d/lua.host.dir.conf"
       # - "!openresty/**"
       # - "!other/**"
       # swoole
